@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "124435812313",
+    "project_id": "kotlin7707",
+    "storage_bucket": "kotlin7707.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:124435812313:android:080e5e36ae4c85ed6cd3c8",
+        "android_client_info": {
+          "package_name": "com.example.ramazanstestapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBTO7ATnBvUUliyXPzWm9ixj7FpHMRvi34"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

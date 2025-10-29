@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Ramazan\'s test application</string>
+    <string name="choice_your_nfavorite_coffee">Choice your \nFavorite Coffee</string>
+    <string name="get_started">Get Started</string>
+    <string name="men_seni_soyyan_medine">Men seni Soyyan Medine</string>
+    <string name="search_anything">Search anything...</string>
+    <string name="popular_coffees">Popular Coffees</string>
+    <string name="category">Category</string>
+    <string name="see_all">See all</string>
+    <string name="cart">Cart</string>
+    <string name="explorer">Explorer</string>
+    <string name="wishlist">Wishlist</string>
+    <string name="my_order">My order</string>
+    <string name="your_text_here">your_text_here</string>
+    <string name="ejen_yyrtyan_kofe_dunyasyna_hush_geldiniz">Ejen yyrtyan kofe dunyasyna hush geldiniz</string>
+    <string name="bas_reska">Bas reska</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.RamazansTestApplication" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <style name="CircleCornerImageV">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">
+            15dp
+        </item>
+    </style>
+</resources>

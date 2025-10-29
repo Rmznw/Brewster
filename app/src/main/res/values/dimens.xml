@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Main content paddings and margins for responsive layouts -->
+    <dimen name="main_content_padding_bottom">90dp</dimen>
+    <dimen name="main_content_margin_horizontal">16dp</dimen>
+    <dimen name="main_content_margin_top">16dp</dimen>
+</resources>
+
