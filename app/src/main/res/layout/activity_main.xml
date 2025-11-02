@@ -245,7 +245,7 @@
     <LinearLayout
         android:id="@+id/bottomBarContainer"
         android:layout_width="match_parent"
-        android:layout_height="75dp"
+        android:layout_height="85dp"
         android:background="@color/white"
         android:gravity="center"
         android:orientation="horizontal"
