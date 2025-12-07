@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF9F5"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <!-- Back + Favorite -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageButton
+                android:id="@+id/btnBack"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:layout_alignParentStart="true"
+                android:background="@android:color/transparent"
+                android:contentDescription="Back"
+                android:src="@drawable/back" />
+
+            <ImageButton
+                android:id="@+id/favBtn"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:layout_alignParentEnd="true"
+                android:background="@android:color/transparent"
+                android:contentDescription="Favorite"
+                android:src="@drawable/favorite_white" />
+        </RelativeLayout>
+
+        <!-- Product Image -->
+        <ImageView
+            android:id="@+id/picMain"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:layout_marginTop="8dp"
+            android:padding="16dp"
+
+            android:scaleType="fitCenter"
+            android:src="@drawable/bg_cofee" />
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/titleTxt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Title"
+            android:textColor="#3E2723"
+            android:textSize="25sp"
+            android:textStyle="bold" />
+
+        <!-- Coffee Size -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="12dp"
+            android:text="Coffee Size"
+            android:textColor="@color/darkBrown"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <!-- Quantity + Star -->
+        <LinearLayout
+            android:layout_width="300dp"
+            android:layout_height="50dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/cream_bg"
+            android:orientation="horizontal"
+            android:textAlignment="center">
+
+            <TextView
+                android:id="@+id/smallBtn"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:layout_marginStart="20dp"
+                android:gravity="center"
+                android:padding="8dp"
+                android:text="Small"
+                android:textAlignment="center"
+                android:textColor="@color/darkBrown" />
+
+            <TextView
+                android:id="@+id/mediumBtn"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_marginStart="50dp"
+
+                android:buttonTint="#8D6E63"
+                android:gravity="center"
+                android:padding="5dp"
+                android:text="Medium"
+                android:textColor="@color/darkBrown" />
+
+            <TextView
+                android:id="@+id/largeBtn"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_marginStart="50dp"
+                android:gravity="center"
+                android:padding="7dp"
+                android:text="Large"
+                android:textColor="@color/darkBrown" />
+
+        </LinearLayout>
+
+        <LinearLayout
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="13dp"
+            android:layout_marginBottom="10dp"
+            android:gravity="start"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:background="@drawable/brown_stroke_bg"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingBottom="3dp">
+
+
+                <TextView
+                    android:id="@+id/minusBtn"
+                    android:layout_width="45dp"
+                    android:layout_height="40dp"
+                    android:paddingTop="10dp"
+                    android:text="-"
+                    android:textAlignment="center"
+
+                    android:textColor="@color/darkBrown"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/numberInCartTxt"
+                    android:layout_width="40dp"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+
+                    android:text="0"
+                    android:textColor="#3E2723"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <TextView
+
+                    android:id="@+id/plusBtn"
+                    android:layout_width="45dp"
+                    android:layout_height="40dp"
+                    android:paddingTop="10dp"
+                    android:text="+"
+                    android:textAlignment="center"
+                    android:textColor="@color/darkBrown"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+
+
+            <TextView
+                android:id="@+id/ratingTxt"
+                android:layout_width="35dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="145dp"
+                android:gravity="center"
+                android:text="0"
+                android:textColor="@color/darkBrown"
+                android:textSize="12sp"
+                android:textStyle="bold">
+
+
+            </TextView>
+
+            <ImageView
+                android:layout_width="30dp"
+                android:layout_height="match_parent"
+                android:layout_gravity="center"
+
+
+                android:src="@drawable/star" />
+
+
+        </LinearLayout>
+
+        <!-- Description -->
+        <!--        <TextView-->
+        <!--            android:layout_marginTop="4dp"-->
+
+        <!--            android:text="Description"-->
+        <!--            android:textColor="#5D4037"-->
+        <!--            android:textStyle="bold" />-->
+
+        <TextView
+            android:id="@+id/tvDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Description"
+            android:textColor="#6D4C41"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+
+            android:id="@+id/descriptionTxt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="TextView"
+            android:textColor="@color/black"
+            android:textSize="18sp">
+
+        </TextView>
+
+        <!-- Add to Cart -->
+        <Button
+            android:id="@+id/btnAddToCart"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="8dp"
+            android:background="@drawable/brown_full_corner_bg"
+            android:text="Add to Cart"
+            android:textAllCaps="true"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold" />
+
+        <!-- Price -->
+        <TextView
+
+            android:layout_marginBottom="40dp"
+            android:id="@+id/tvPrice"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:text="0$"
+            android:textColor="#3E2723"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+</ScrollView>

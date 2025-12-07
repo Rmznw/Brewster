@@ -10,6 +10,7 @@ import android.view.ViewGroup
 import androidx.compose.material3.FabPosition
 import androidx.core.content.ContextCompat
 import androidx.recyclerview.widget.RecyclerView
+import com.example.ramazanstestapplication.Activity.ItemsListActivity
 import com.example.ramazanstestapplication.Domain.CategoryModel
 import com.example.ramazanstestapplication.R
 import com.example.ramazanstestapplication.R.*
@@ -37,7 +38,10 @@ class CategoryAdapter(val items: MutableList<CategoryModel>) :
         return ViewHolder(binding)
     }
 
-    override fun onBindViewHolder(holder: CategoryAdapter.ViewHolder, @SuppressLint("RecyclerView") position: Int) {
+    override fun onBindViewHolder(
+        holder: CategoryAdapter.ViewHolder,
+        @SuppressLint("RecyclerView") position: Int
+    ) {
         val item = items[position]
         holder.binding.titleCat.text = item.title
 
@@ -48,8 +52,15 @@ class CategoryAdapter(val items: MutableList<CategoryModel>) :
             notifyItemChanged(selectedPosition)
 
             android.os.Handler(Looper.getMainLooper()).postDelayed({
+                val intent = Intent(context, ItemsListActivity::class.java).apply {
+                    putExtra("id", item.id.toString())
+                    putExtra("title", item.title)
+                }
 
+                ContextCompat.startActivity(context, intent, null)
             }, 500)
+
+
         }
 
         if (selectedPosition == position) {

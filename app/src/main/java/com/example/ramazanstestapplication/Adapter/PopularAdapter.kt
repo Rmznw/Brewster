@@ -2,10 +2,12 @@ package com.example.ramazanstestapplication.Adapter
 
 import android.annotation.SuppressLint
 import android.content.Context
+import android.content.Intent
 import android.view.LayoutInflater
 import android.view.ViewGroup
 import androidx.recyclerview.widget.RecyclerView
 import com.bumptech.glide.Glide
+import com.example.ramazanstestapplication.Activity.DetailActivity
 import com.example.ramazanstestapplication.Adapter.PopularAdapter.Viewholder
 import com.example.ramazanstestapplication.Domain.ItemsModel
 import com.example.ramazanstestapplication.databinding.ViewholderPopularBinding
@@ -39,6 +41,9 @@ class PopularAdapter(val items: MutableList<ItemsModel>) :
         }
 
         holder.itemView.setOnClickListener {
+            val intent= Intent(context, DetailActivity::class.java)
+            intent.putExtra("object",items[position])
+            context.startActivity(intent)
         }
     }
 
